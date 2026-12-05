@@ -1,6 +1,6 @@
-# Suspension Project — Double Wishbone SLA (CATIA V5 & 3D Simulation)
+# Suspension Project — Double Wishbone SLA
 
-Conception 3D complète d'une suspension automobile avant à **double triangulation asymétrique (Double Wishbone SLA)** avec **barre stabilisatrice**, modélisée sous **CATIA V5** et validée par **simulation cinématique et dynamique 3D**.
+Conception 3D complète d'une suspension automobile avant à **double triangulation asymétrique (Double Wishbone SLA)** avec **barre stabilisatrice**, modélisée sous **CATIA V5**
 
 ## Structure du dépôt
 
